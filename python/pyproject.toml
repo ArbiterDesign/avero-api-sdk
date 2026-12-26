@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "avero-api"
+version = "0.1.0"
+description = "Python client for the Avero API"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Arbiter Design" }]
+keywords = ["avero", "api", "client", "sdk"]
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27,<1",
+    "typing-extensions>=4.0; python_version < '3.11'",
+]
+classifiers = [
+    "Private :: Do Not Upload",
+    "Framework :: AsyncIO",
+    "Programming Language :: Python :: 3",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Documentation = "https://developers.avero.gg/docs/sdks"
+Source = "https://github.com/ArbiterDesign/avero-api-sdk"
+Support = "https://support.arbiter.gg"
+
+[dependency-groups]
+dev = ["mypy", "pytest", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/avero_api"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests"]
+
+[tool.mypy]
+strict = true
+warn_return_any = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["src/avero_api/_sync"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
