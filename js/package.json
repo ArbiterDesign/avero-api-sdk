@@ -1,0 +1,53 @@
+{
+  "name": "avero-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JavaScript and TypeScript client for the Avero API",
+  "keywords": [
+    "avero",
+    "api",
+    "client",
+    "sdk"
+  ],
+  "homepage": "https://developers.avero.gg/docs/sdks",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArbiterDesign/avero-api-sdk.git",
+    "directory": "js"
+  },
+  "bugs": "https://support.arbiter.gg",
+  "author": "Arbiter Design",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "format": "prettier --write .",
+    "test": "vitest run"
+  },
+  "prettier": {
+    "semi": false,
+    "printWidth": 100,
+    "arrowParens": "avoid",
+    "trailingComma": "none"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "prettier": "^3.6.0",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0"
+  }
+}
