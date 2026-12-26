@@ -1,0 +1,900 @@
+[
+  {
+    "path": "/v1/u",
+    "resource": "players",
+    "method": "find",
+    "args": [
+      "sage"
+    ],
+    "query": {
+      "name": "sage"
+    },
+    "list": "players",
+    "body": {
+      "players": [
+        {
+          "id": "66bc9f21d4a07be3905c1e42",
+          "nickname": "Sage",
+          "username": "sage"
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/u/66bc9f21d4a07be3905c1e42",
+    "resource": "players",
+    "method": "get",
+    "signedIn": "profile",
+    "args": [
+      "66bc9f21d4a07be3905c1e42"
+    ],
+    "query": {},
+    "body": {
+      "id": "66bc9f21d4a07be3905c1e42",
+      "nickname": "Sage",
+      "username": "sage",
+      "level": 42,
+      "memberSince": "2026-08-14",
+      "banner": "Apollo",
+      "title": "Already Here",
+      "places": [
+        {
+          "board": "kills",
+          "period": "week",
+          "place": 2
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/u/66bc9f21d4a07be3905c1e42/stats",
+    "resource": "players",
+    "method": "stats",
+    "signedIn": "stats",
+    "args": [
+      "66bc9f21d4a07be3905c1e42"
+    ],
+    "query": {},
+    "body": {
+      "id": "66bc9f21d4a07be3905c1e42",
+      "level": 42,
+      "matches": 318,
+      "wins": 171,
+      "losses": 139,
+      "draws": 8,
+      "winRate": 0.538,
+      "kills": 4210,
+      "deaths": 3115,
+      "assists": 962,
+      "kd": 1.35,
+      "accuracy": 0.27,
+      "headshotRate": 0.18,
+      "bestStreak": 14,
+      "hoursPlayed": 46.5
+    }
+  },
+  {
+    "path": "/v1/u/66bc9f21d4a07be3905c1e42/weapons",
+    "resource": "players",
+    "method": "weapons",
+    "signedIn": "weapons",
+    "args": [
+      "66bc9f21d4a07be3905c1e42"
+    ],
+    "query": {},
+    "list": "weapons",
+    "body": {
+      "id": "66bc9f21d4a07be3905c1e42",
+      "weapons": [
+        {
+          "id": "aegis",
+          "kills": 1986,
+          "shots": 61240,
+          "hits": 16535,
+          "accuracy": 0.27,
+          "headshots": 3142,
+          "headshotRate": 0.19,
+          "damage": 291016
+        },
+        {
+          "id": "polaris",
+          "kills": 1124,
+          "shots": 4870,
+          "hits": 1656,
+          "accuracy": 0.34,
+          "headshots": 513,
+          "headshotRate": 0.31,
+          "damage": 164320
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/u/66bc9f21d4a07be3905c1e42/career",
+    "resource": "players",
+    "method": "career",
+    "signedIn": "career",
+    "args": [
+      "66bc9f21d4a07be3905c1e42"
+    ],
+    "query": {},
+    "body": {
+      "id": "66bc9f21d4a07be3905c1e42",
+      "bests": {
+        "kills": 31,
+        "streak": 14,
+        "damage": 4620,
+        "kd": 5.2,
+        "accuracy": 0.46
+      },
+      "modes": [
+        {
+          "mode": "3v3v3",
+          "matches": 214,
+          "wins": 118,
+          "kd": 1.41,
+          "accuracy": 0.28
+        },
+        {
+          "mode": "ffa",
+          "matches": 104,
+          "wins": 53,
+          "kd": 1.22,
+          "accuracy": 0.25
+        }
+      ],
+      "maps": [
+        {
+          "map": "crucible",
+          "matches": 318,
+          "wins": 171,
+          "kd": 1.35,
+          "accuracy": 0.27
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/u/66bc9f21d4a07be3905c1e42/form",
+    "resource": "players",
+    "method": "form",
+    "signedIn": "form",
+    "args": [
+      "66bc9f21d4a07be3905c1e42"
+    ],
+    "query": {},
+    "body": {
+      "id": "66bc9f21d4a07be3905c1e42",
+      "week": {
+        "matches": 24,
+        "wins": 13,
+        "kills": 402,
+        "deaths": 291,
+        "headshotRate": 0.19,
+        "minutes": 176
+      },
+      "recent": [
+        "win",
+        "loss",
+        "win",
+        "win",
+        "loss",
+        "win",
+        "draw",
+        "loss",
+        "win",
+        "win"
+      ]
+    }
+  },
+  {
+    "path": "/v1/leaderboards/kills",
+    "resource": "players",
+    "method": "leaderboard",
+    "args": [
+      "kills"
+    ],
+    "query": {},
+    "list": "entries",
+    "body": {
+      "board": "kills",
+      "period": "week",
+      "entries": [
+        {
+          "place": 1,
+          "id": "66b1d07c9e52fa1183d6b0a7",
+          "nickname": "Bunny",
+          "username": "bunny",
+          "level": 51,
+          "value": 902
+        },
+        {
+          "place": 2,
+          "id": "66bc9f21d4a07be3905c1e42",
+          "nickname": "Sage",
+          "username": "sage",
+          "level": 42,
+          "value": 847
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/u/66bc9f21d4a07be3905c1e42/matches",
+    "resource": "players",
+    "method": "matches",
+    "args": [
+      "66bc9f21d4a07be3905c1e42"
+    ],
+    "query": {},
+    "list": "matches",
+    "paginated": true,
+    "body": {
+      "page": 1,
+      "totalPages": 16,
+      "matches": [
+        {
+          "id": "r_8f21c",
+          "endedAt": "2026-12-24T21:14:08Z",
+          "mode": "3v3v3",
+          "map": "crucible",
+          "minutes": 6.8,
+          "result": "win",
+          "score": {
+            "blue": 30,
+            "gold": 26,
+            "red": 21
+          },
+          "team": "blue",
+          "place": 2,
+          "kills": 14,
+          "deaths": 8,
+          "assists": 6,
+          "damage": 1986,
+          "headshotRate": 0.15,
+          "accuracy": 0.3,
+          "topWeapon": "aegis"
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/matches/r_8f21c",
+    "resource": "matches",
+    "method": "get",
+    "args": [
+      "r_8f21c"
+    ],
+    "query": {},
+    "body": {
+      "id": "r_8f21c",
+      "startedAt": "2026-12-24T21:07:20Z",
+      "mode": "3v3v3",
+      "map": "crucible",
+      "region": "eu",
+      "minutes": 6.8,
+      "endedBy": "kill_limit",
+      "score": {
+        "blue": 30,
+        "gold": 26,
+        "red": 21
+      },
+      "players": [
+        {
+          "id": "66b1d07c9e52fa1183d6b0a7",
+          "nickname": "Bunny",
+          "team": "gold",
+          "place": 1,
+          "kills": 15,
+          "deaths": 8,
+          "assists": 4,
+          "damage": 2104,
+          "headshots": 17
+        },
+        {
+          "id": "66bc9f21d4a07be3905c1e42",
+          "nickname": "Sage",
+          "team": "blue",
+          "place": 2,
+          "kills": 14,
+          "deaths": 8,
+          "assists": 6,
+          "damage": 1986,
+          "headshots": 15
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/matches/r_8f21c/u/66bc9f21d4a07be3905c1e42",
+    "resource": "matches",
+    "method": "player",
+    "args": [
+      "r_8f21c",
+      "66bc9f21d4a07be3905c1e42"
+    ],
+    "query": {},
+    "body": {
+      "id": "66bc9f21d4a07be3905c1e42",
+      "team": "blue",
+      "result": "win",
+      "place": 2,
+      "kills": 14,
+      "deaths": 8,
+      "assists": 6,
+      "bestStreak": 7,
+      "damage": 1986,
+      "damageTaken": 1540,
+      "landed": {
+        "head": 15,
+        "body": 64,
+        "limbs": 22
+      },
+      "weapons": [
+        {
+          "id": "aegis",
+          "kills": 10,
+          "shots": 304,
+          "hits": 88,
+          "headshots": 12,
+          "damage": 1514
+        },
+        {
+          "id": "sentinel",
+          "kills": 4,
+          "shots": 38,
+          "hits": 13,
+          "headshots": 3,
+          "damage": 472
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/matches/r_8f21c/kills",
+    "resource": "matches",
+    "method": "kills",
+    "args": [
+      "r_8f21c"
+    ],
+    "query": {},
+    "list": "kills",
+    "body": {
+      "kills": [
+        {
+          "seconds": 14.2,
+          "killer": "66b1d07c9e52fa1183d6b0a7",
+          "victim": "66d20f6be1c8a74590b3e6d1",
+          "weapon": "polaris",
+          "headshot": true,
+          "distance": 71,
+          "era": "present",
+          "from": [
+            -22.4,
+            6.1,
+            40.8
+          ],
+          "to": [
+            31.7,
+            2,
+            -4.6
+          ]
+        },
+        {
+          "seconds": 19.8,
+          "killer": "66bc9f21d4a07be3905c1e42",
+          "victim": "66cf5a3370d9be2184a67c0f",
+          "assists": [
+            "66c4e8105bb7d92f6a03c518"
+          ],
+          "weapon": "aegis",
+          "headshot": false,
+          "distance": 24,
+          "era": "past",
+          "from": [
+            12.6,
+            2,
+            8.3
+          ],
+          "to": [
+            -4.1,
+            2,
+            25.5
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/matches/r_8f21c/duels",
+    "resource": "matches",
+    "method": "duels",
+    "args": [
+      "r_8f21c"
+    ],
+    "query": {},
+    "list": "duels",
+    "body": {
+      "duels": [
+        {
+          "players": [
+            "66bc9f21d4a07be3905c1e42",
+            "66b1d07c9e52fa1183d6b0a7"
+          ],
+          "kills": [
+            3,
+            4
+          ]
+        },
+        {
+          "players": [
+            "66bc9f21d4a07be3905c1e42",
+            "66c4e8105bb7d92f6a03c518"
+          ],
+          "kills": [
+            2,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/stats/weapons",
+    "resource": "stats",
+    "method": "weapons",
+    "args": [],
+    "query": {},
+    "list": "weapons",
+    "body": {
+      "days": 30,
+      "weapons": [
+        {
+          "id": "aegis",
+          "useRate": 0.46,
+          "killShare": 0.34,
+          "accuracy": 0.24,
+          "headshotRate": 0.19,
+          "damagePerMatch": 1184,
+          "killsPerMatch": 5.1,
+          "winRate": 0.35
+        },
+        {
+          "id": "lockjaw",
+          "useRate": 0.38,
+          "killShare": 0.27,
+          "accuracy": 0.22,
+          "headshotRate": 0.14,
+          "damagePerMatch": 1067,
+          "killsPerMatch": 4.8,
+          "winRate": 0.33
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/stats/weapons/aegis",
+    "resource": "stats",
+    "method": "weapon",
+    "args": [
+      "aegis"
+    ],
+    "query": {},
+    "body": {
+      "id": "aegis",
+      "days": 7,
+      "daily": [
+        {
+          "date": "2026-12-23",
+          "killShare": 0.35,
+          "accuracy": 0.25
+        },
+        {
+          "date": "2026-12-24",
+          "killShare": 0.34,
+          "accuracy": 0.24
+        }
+      ],
+      "modes": [
+        {
+          "mode": "3v3v3",
+          "killShare": 0.36,
+          "accuracy": 0.25
+        }
+      ],
+      "maps": [
+        {
+          "map": "crucible",
+          "killShare": 0.34,
+          "accuracy": 0.24
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/stats/maps",
+    "resource": "stats",
+    "method": "maps",
+    "args": [],
+    "query": {},
+    "list": "maps",
+    "body": {
+      "days": 30,
+      "maps": [
+        {
+          "map": "crucible",
+          "playShare": 1,
+          "averageMinutes": 7.3,
+          "killsPerMinute": 10.6,
+          "topWeapon": "aegis"
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/stats/modes",
+    "resource": "stats",
+    "method": "modes",
+    "args": [],
+    "query": {},
+    "list": "modes",
+    "body": {
+      "days": 30,
+      "modes": [
+        {
+          "mode": "3v3v3",
+          "playShare": 0.62,
+          "averageMinutes": 6.4,
+          "averagePlayers": 8.8,
+          "killsPerMinute": 10.9,
+          "headshotRate": 0.18
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/stats/queue",
+    "resource": "stats",
+    "method": "queue",
+    "args": [],
+    "query": {},
+    "list": "queues",
+    "body": {
+      "days": 7,
+      "queues": [
+        {
+          "mode": "3v3v3",
+          "region": "eu",
+          "medianSeconds": 21,
+          "p90Seconds": 58
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/weapons",
+    "resource": "game",
+    "method": "weapons",
+    "args": [],
+    "query": {},
+    "list": "weapons",
+    "body": {
+      "weapons": [
+        {
+          "id": "aegis",
+          "name": "Aegis C1",
+          "slot": "primary",
+          "damage": 18,
+          "headshotMultiplier": 1.5,
+          "limbMultiplier": 0.75,
+          "fullDamageTo": 100,
+          "minDamageFrom": 220,
+          "minDamage": 14,
+          "magazine": 30,
+          "roundsPerMinute": 600,
+          "reloadSeconds": 2.2
+        },
+        {
+          "id": "raphide",
+          "name": "Raphide",
+          "slot": "primary",
+          "damage": 13,
+          "pellets": 8,
+          "headshotMultiplier": 1.25,
+          "limbMultiplier": 0.75,
+          "fullDamageTo": 15,
+          "minDamageFrom": 50,
+          "minDamage": 3,
+          "magazine": 8,
+          "roundsPerMinute": 71,
+          "reloadSeconds": 2.6
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/weapons/lockjaw",
+    "resource": "game",
+    "method": "weapon",
+    "args": [
+      "lockjaw"
+    ],
+    "query": {},
+    "body": {
+      "id": "lockjaw",
+      "name": "Lockjaw",
+      "slot": "primary",
+      "damage": 13,
+      "headshotMultiplier": 1.5,
+      "limbMultiplier": 0.75,
+      "fullDamageTo": 40,
+      "minDamageFrom": 100,
+      "minDamage": 7,
+      "magazine": 35,
+      "roundsPerMinute": 857,
+      "reloadSeconds": 1.8
+    }
+  },
+  {
+    "path": "/v1/weapons/aegis/damage",
+    "resource": "game",
+    "method": "damage",
+    "args": [
+      "aegis"
+    ],
+    "query": {},
+    "body": {
+      "id": "aegis",
+      "distance": 160,
+      "head": 24,
+      "body": 16,
+      "limb": 12
+    }
+  },
+  {
+    "path": "/v1/cosmetics",
+    "resource": "game",
+    "method": "cosmetics",
+    "args": [],
+    "query": {},
+    "body": {
+      "skins": [
+        {
+          "id": "cache_lockjaw_ocean_croc",
+          "name": "Ocean Croc",
+          "weapon": "lockjaw"
+        }
+      ],
+      "banners": [
+        {
+          "id": "banner_apollo",
+          "name": "Apollo"
+        }
+      ],
+      "titles": [
+        {
+          "id": "title_already_here",
+          "name": "Already Here"
+        }
+      ],
+      "effects": [
+        {
+          "id": "effect_prism",
+          "name": "Prism"
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/maps",
+    "resource": "game",
+    "method": "maps",
+    "args": [],
+    "query": {},
+    "list": "maps",
+    "body": {
+      "maps": [
+        {
+          "id": "crucible",
+          "name": "Crucible",
+          "modes": [
+            "3v3v3",
+            "ffa"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/modes",
+    "resource": "game",
+    "method": "modes",
+    "args": [],
+    "query": {},
+    "list": "modes",
+    "body": {
+      "modes": [
+        {
+          "id": "3v3v3",
+          "name": "3v3v3",
+          "teams": 3,
+          "killLimit": 30,
+          "playersToStart": 9
+        },
+        {
+          "id": "ffa",
+          "name": "FFA",
+          "teams": 0,
+          "killLimit": 100,
+          "playersToStart": 2
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/shop",
+    "resource": "game",
+    "method": "shop",
+    "args": [],
+    "query": {},
+    "list": "items",
+    "body": {
+      "items": [
+        {
+          "id": "cache_lockjaw_ocean_croc",
+          "name": "Ocean Croc",
+          "type": "skin",
+          "price": 1200,
+          "currency": "chrons",
+          "until": "2027-01-07T00:00:00Z"
+        },
+        {
+          "id": "banner_apollo",
+          "name": "Apollo",
+          "type": "banner",
+          "price": 4000,
+          "currency": "bytes",
+          "until": null
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/season",
+    "resource": "game",
+    "method": "season",
+    "args": [],
+    "query": {},
+    "body": {
+      "name": "Season 1",
+      "endsAt": "2027-02-28T00:00:00Z",
+      "xpPerTier": 5000,
+      "tiers": [
+        {
+          "tier": 1,
+          "free": {
+            "type": "bytes",
+            "amount": 500
+          },
+          "premium": {
+            "type": "chrons",
+            "amount": 100
+          }
+        },
+        {
+          "tier": 2,
+          "free": null,
+          "premium": {
+            "type": "item",
+            "item": "banner_apollo"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/patch-notes",
+    "resource": "game",
+    "method": "patchNotes",
+    "args": [],
+    "query": {},
+    "list": "patchNotes",
+    "paginated": true,
+    "body": {
+      "page": 1,
+      "totalPages": 4,
+      "patchNotes": [
+        {
+          "version": "1.4.0",
+          "title": "Weapon recoil",
+          "type": "update",
+          "publishedAt": "2026-12-18T17:00:00Z",
+          "body": "Every weapon has new recoil. The Aegis C1 kicks less in short bursts."
+        }
+      ]
+    }
+  },
+  {
+    "path": "/v1/u/66bc9f21d4a07be3905c1e42/inventory",
+    "resource": "players",
+    "method": "",
+    "signedIn": "inventory",
+    "args": [
+      "66bc9f21d4a07be3905c1e42"
+    ],
+    "query": {},
+    "body": {
+      "id": "66bc9f21d4a07be3905c1e42",
+      "skins": [
+        {
+          "id": "cache_sentinel_golden_rev",
+          "name": "Golden Rev",
+          "rarity": "artisan",
+          "since": "2026-11-21T18:00:00Z"
+        }
+      ],
+      "banners": [
+        {
+          "id": "banner_apollo",
+          "name": "Apollo",
+          "rarity": "enhanced",
+          "since": "2026-11-21T18:00:00Z"
+        }
+      ],
+      "titles": [],
+      "effects": []
+    }
+  },
+  {
+    "path": "/v1/u/66bc9f21d4a07be3905c1e42/loadouts",
+    "resource": "players",
+    "method": "",
+    "signedIn": "loadouts",
+    "args": [
+      "66bc9f21d4a07be3905c1e42"
+    ],
+    "query": {},
+    "body": {
+      "id": "66bc9f21d4a07be3905c1e42",
+      "loadouts": [
+        {
+          "name": "Main",
+          "primary": "aegis",
+          "secondary": "sentinel",
+          "active": true
+        },
+        {
+          "name": "Long range",
+          "primary": "polaris",
+          "secondary": null,
+          "active": false
+        }
+      ],
+      "skins": {
+        "aegis": "cache_aegis_boristech",
+        "sentinel": "cache_sentinel_golden_rev"
+      }
+    }
+  },
+  {
+    "path": "/v1/app",
+    "resource": "app",
+    "method": "app",
+    "args": [],
+    "query": {},
+    "body": {
+      "id": "6b2ede5700890a3393c45650",
+      "name": "Matchline",
+      "plan": "pro",
+      "permissions": [
+        "players",
+        "matches",
+        "stats",
+        "game"
+      ],
+      "requestsThisMonth": 72740,
+      "requestsLeft": 927260,
+      "resetsAt": "2027-01-01T00:00:00Z"
+    }
+  }
+]
