@@ -4,20 +4,11 @@ JavaScript and TypeScript client for the [Avero API](https://developers.avero.gg
 
 ## Install
 
-Requires Node.js 22 or newer. The package isn't on npm yet, so build it from source:
-
 ```sh
-git clone https://github.com/ArbiterDesign/avero-api-sdk
-cd avero-api-sdk/js
-npm install
-npm run build
+npm install avero-api
 ```
 
-Then add it to your project:
-
-```sh
-npm install /path/to/avero-api-sdk/js
-```
+Requires Node.js 22 or newer.
 
 ## Usage
 

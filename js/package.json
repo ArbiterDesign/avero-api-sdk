@@ -1,7 +1,6 @@
 {
   "name": "avero-api",
   "version": "0.1.0",
-  "private": true,
   "description": "JavaScript and TypeScript client for the Avero API",
   "keywords": [
     "avero",
@@ -34,6 +33,7 @@
   ],
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
     "typecheck": "tsc -p tsconfig.json",
     "format": "prettier --write .",
     "test": "vitest run"

@@ -4,11 +4,11 @@ Python client for the [Avero API](https://developers.avero.gg/docs).
 
 ## Install
 
-Requires Python 3.10 or newer. The package isn't on PyPI yet, so install it from GitHub:
-
 ```sh
-pip install "avero-api @ git+https://github.com/ArbiterDesign/avero-api-sdk#subdirectory=python"
+pip install avero-api
 ```
+
+Requires Python 3.10 or newer.
 
 ## Usage
 

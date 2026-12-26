@@ -17,7 +17,7 @@ dependencies = [
     "typing-extensions>=4.0; python_version < '3.11'",
 ]
 classifiers = [
-    "Private :: Do Not Upload",
+    "Development Status :: 4 - Beta",
     "Framework :: AsyncIO",
     "Programming Language :: Python :: 3",
     "Typing :: Typed",
